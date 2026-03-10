@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "openapi-swagger": {
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "E:/API-MCP"],
+      "env": {
+        "NODE_ENV": "production",
+        "OPENAPI_SOURCE_URL": "http://172.30.0.19:31184/doc.html#/home"
+      }
+    }
+  }
+}
+
